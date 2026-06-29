@@ -1045,6 +1045,272 @@ transform: scale(1.12);
     .carousel-indicators .active{
         width:24px;
     }
+  
+    .tab-pane .container-fluid{
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+
+    .tab-pane .row{
+        row-gap: 1.5rem !important;
+    }
+
+    .tab-pane .col-md-6,
+    .tab-pane .col-lg-4{
+        width:100%;
+    }
+
+    .corner{
+        width:100%;
+        height:100%;
+        padding:1.2rem !important;
+    }
+
+    .corner .px-4{
+        padding-left:0 !important;
+        padding-right:0 !important;
+    }
+
+    .corner h5{
+        font-size:1.3rem;
+    }
+
+    .corner p{
+        font-size:.95rem;
+        line-height:1.7;
+    }
+
+    .corner .gap-3{
+        gap:.5rem !important;
+        flex-wrap:wrap;
+    }
+
+    .corner .gap-3 > div{
+        margin-top:.8rem !important;
+    }
+
+    .corner h6{
+        font-size:.75rem;
+        white-space:nowrap;
+    }
+
+    .services{
+        margin-top:4rem !important;
+    }
+
+    .services .container-fluid{
+        padding-left:1rem !important;
+        padding-right:1rem !important;
+    }
+
+    .services .services-text{
+        width:100% !important;
+        padding:0 1rem !important;
+        font-size:16px !important;
+    }
+
+    .services h2{
+        font-size:2rem !important;
+        line-height:1.3;
+        padding:0 1rem;
+    }
+
+    .services .row{
+        row-gap:1.5rem !important;
+    }
+
+    .services .col-md-6,
+    .services .col-lg-4{
+        width:100%;
+    }
+
+    .corner-borders{
+        width:100%;
+        padding:1.4rem !important;
+        border-radius:20px !important;
+    }
+
+    .corner-borders .px-4{
+        padding-left:0 !important;
+        padding-right:0 !important;
+    }
+
+    .corner-borders h5{
+        font-size:1.35rem;
+    }
+
+    .corner-borders p{
+        font-size:.95rem;
+        line-height:1.8;
+    }
+
+    .corner-borders h6{
+        font-size:.9rem;
+    }
+
+    .corner-borders .text-hover{
+        margin-top:1.5rem !important;
+    }
+
+    .pos3,
+    .pos4,
+    .pos5,
+    .pos6,
+    .pos7,
+    .pos8{
+        width:60px;
+        height:60px;
+    }
+
+    .pos3 i,
+    .pos4 i,
+    .pos5 i,
+    .pos6 i,
+    .pos7 i,
+    .pos8 i{
+        font-size:22px !important;
+    }
+
+    .Contact .container-fluid{
+        padding-left:1rem !important;
+        padding-right:1rem !important;
+    }
+
+    .Contact h2{
+        font-size:2.3rem !important;
+        line-height:1.2;
+    }
+
+    .Contact .services-text{
+        width:100% !important;
+        padding:0 1rem !important;
+        font-size:16px !important;
+    }
+
+    .custom-card{
+        width:100% !important;
+        max-width:100% !important;
+        margin-top:2rem;
+    }
+
+    .custom-card .col-lg-8{
+        padding:1.5rem !important;
+    }
+
+    .custom-card .row>.col-md-6{
+        margin-bottom:1rem;
+    }
+
+    .custom-card input,
+    .custom-card select,
+    .custom-card textarea{
+        font-size:15px;
+    }
+
+
+    .custom-card .col-4{
+        width:100%;
+    }
+
+    .btn-custom{
+        margin-bottom:.8rem;
+    }
+
+
+    .side-panel{
+        padding:2rem 1.5rem !important;
+        border-radius:0 0 20px 20px;
+    }
+
+    .side-panel h3{
+        font-size:1.5rem;
+    }
+
+    .icon-box{
+        width:45px;
+        height:45px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+    }
+
+    .side-panel h6{
+        font-size:1rem;
+    }
+
+    .side-panel p{
+        font-size:.9rem;
+    }
+
+    .btn-submit{
+        font-size:16px;
+        padding:14px !important;
+    }
+
+
+    .FAQ{
+        padding:4rem 0 !important;
+        margin:0 !important;
+    }
+
+    .FAQ .container-fluid{
+        padding-left:1rem !important;
+        padding-right:1rem !important;
+    }
+
+    .FAQ h2{
+        font-size:2rem !important;
+        line-height:1.3;
+    }
+
+    .FAQ .services-text{
+        width:100% !important;
+        padding:0 1rem !important;
+        font-size:16px !important;
+    }
+
+    .custom-accordion-container{
+        width:100% !important;
+        margin-top:2rem;
+    }
+
+    .accordion-item{
+        border-radius:18px !important;
+        overflow:hidden;
+        margin-bottom:1rem;
+    }
+
+    .accordion-button{
+        padding:1rem !important;
+        font-size:15px !important;
+        line-height:1.6;
+    }
+
+    .accordion-body{
+        padding:1rem !important;
+    }
+
+    .accordion-body p{
+        font-size:15px !important;
+        line-height:1.8;
+    }
+
+    .accordion-body ul{
+        padding-left:0;
+        margin-bottom:0;
+    }
+
+    .accordion-body li{
+        font-size:14px;
+        line-height:1.7;
+        display:flex;
+        align-items:flex-start;
+    }
+
+    .accordion-body li i{
+        margin-top:4px;
+        flex-shrink:0;
+    }
 
 
 
