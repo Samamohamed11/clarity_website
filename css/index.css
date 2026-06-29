@@ -1312,7 +1312,15 @@ transform: scale(1.12);
         flex-shrink:0;
     }
 
+.pos {
+    width: 65px;
+    height: 65px;
+}
 
+.pos2 {
+    width: 80px;
+    height: 80px;
+}
 
 }
 @media (max-width:576px){
